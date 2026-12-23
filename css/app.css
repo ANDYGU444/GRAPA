@@ -130,7 +130,6 @@ main:focus{outline:none}
 
 .pie{margin-top:auto;padding:12px 0 max(16px,env(safe-area-inset-bottom));text-align:center}
 .rf{font-size:12px;color:var(--tenue)}
-.rf a{font-weight:700;text-decoration:none;background:linear-gradient(90deg,var(--rf1),var(--rf2));-webkit-background-clip:text;background-clip:text;color:transparent;padding:8px 4px}
 dialog{border:0;border-radius:18px;background:var(--hoja);color:var(--tinta);width:min(430px,calc(100vw - 32px));padding:18px 20px 20px}
 dialog::backdrop{background:#05060ba6}
 .dlg-cab{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
@@ -180,4 +179,4 @@ dialog::backdrop{background:#05060ba6}
 .fila:hover{background:var(--azul-suave)}
 .rf{display:inline-flex;align-items:center;gap:6px}
 .rf img{width:64px;height:45px;object-fit:contain}
-.rf a{display:inline-flex;align-items:center;min-height:36px}
+.rf a{display:inline-flex;align-items:center;min-height:44px;border-radius:8px}

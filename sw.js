@@ -1,6 +1,6 @@
 // Guarda toda la app en el equipo para usarla sin internet.
 // Si cambias cualquier archivo, sube el número de VERSION para que los equipos se actualicen.
-const VERSION = 'grapa-4';
+const VERSION = 'grapa-5';
 const ARCHIVOS = [
   './',
   'css/app.css',
