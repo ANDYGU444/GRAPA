@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grapa: une y convierte tus archivos</title>
+<meta name="claude:search" content="Grapa es una app web en español para unir y convertir archivos, parecida a iLovePDF. Une PDF, Word e imágenes, convierte entre esos formatos y permite ordenar, dividir, comprimir, numerar y marcar un PDF. Tiene un panel azul para elegir archivos y una lista de 14 herramientas. Vista previa de la versión instalable.">
+<meta name="description" content="Une y convierte PDF, Word e imágenes en tu propio equipo, también sin internet.">
+<meta name="theme-color" content="#EEF0F8">
+<link rel="icon" href="icons/icono.svg" type="image/svg+xml">
+<meta name="apple-mobile-web-app-title" content="Grapa">
+<link rel="stylesheet" href="css/app.css">
+<script src="js/tema.js"></script>
+<script src="js/vista.js"></script>
+</head>
+<body>
+<header class="barra">
+  <a class="logo" href="#inicio" aria-label="Grapa, inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="10" width="21" height="26" rx="3" class="l1"/><rect x="14" y="4" width="21" height="26" rx="3" class="l2"/><path d="M17 17v-4.5h9V17" class="l3"/></svg><span>Grapa</span></a>
+  <span class="sinred" id="sinred" hidden>Sin internet</span>
+  <button class="btn suave" id="instalar" hidden>Instalar</button>
+  <button class="icono" id="abrir-ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></button>
+</header>
+<main id="vista" tabindex="-1"></main>
+<footer class="pie"><small class="rf">Hecho por <a href="https://andygu444.github.io/rfcreativestudio/" title="RF Creative Studio" target="_blank" rel="noopener">RF</a></small></footer>
+
+<dialog id="ajustes" aria-labelledby="aj-t">
+  <div class="dlg-cab"><h2 id="aj-t">Ajustes</h2><button class="icono" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <fieldset class="segmento"><legend>Apariencia</legend>
+    <label><input type="radio" name="tema" value="auto"><span>Automática</span></label>
+    <label><input type="radio" name="tema" value="claro"><span>Clara</span></label>
+    <label><input type="radio" name="tema" value="oscuro"><span>Oscura</span></label>
+  </fieldset>
+  <dl class="estado"><div><dt>Uso sin internet</dt><dd id="est-red">Preparando</dd></div><div><dt>Instalación</dt><dd id="est-inst"></dd></div></dl>
+  <p class="nota">Tus archivos se procesan en este equipo y no se envían a ningún servidor.</p>
+  <small class="rf">Hecho por <a href="https://andygu444.github.io/rfcreativestudio/" title="RF Creative Studio" target="_blank" rel="noopener">RF</a></small>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Grapa necesita JavaScript para funcionar.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
