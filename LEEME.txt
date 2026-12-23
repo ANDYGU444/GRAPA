@@ -1,0 +1,33 @@
+GRAPA: une y convierte PDF, Word e imágenes
+
+PUBLICARLA (para poder instalarla)
+Una app web sólo se instala si se abre desde una dirección https. Gratis con GitHub Pages:
+1. Crea un repositorio nuevo en github.com, por ejemplo "grapa".
+2. Sube TODO lo que está dentro de esta carpeta (index.html debe quedar en la raíz).
+3. En el repositorio: Settings > Pages > Branch: main > Save.
+4. En uno o dos minutos queda en https://TU-USUARIO.github.io/grapa/
+
+INSTALARLA
+- Computadora o Android (Chrome o Edge): botón "Instalar" arriba a la derecha.
+- iPhone o iPad: ábrela en Safari, Compartir > Agregar a inicio.
+Ábrela una vez con internet y espera a que Ajustes diga "Listo: ya funciona sin conexión".
+
+PROBARLA EN TU COMPUTADORA SIN PUBLICARLA
+Con doble clic en index.html NO funciona. Desde esta carpeta ejecuta:
+    python -m http.server 8000
+y abre http://localhost:8000
+
+SI CAMBIAS ALGO
+Sube el número de VERSION en sw.js (grapa-1, grapa-2...). Si agregas archivos, anótalos también en su lista.
+
+DÓNDE ESTÁ CADA COSA
+css/app.css         colores al inicio del archivo
+js/app.js           pantallas y lista de herramientas
+js/pdf.js           unir, dividir, organizar, comprimir, numerar, marca de agua
+js/word-unir.js     unir Word
+js/word-pdf.js      Word a PDF
+js/pdf-word.js      PDF a Word
+js/imagen.js        imágenes
+vendor/             librerías incluidas: pdf-lib, SortableJS y JSZip (MIT), docx-preview y pdf.js (Apache 2.0)
+
+Hecho por RF

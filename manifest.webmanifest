@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Grapa: une y convierte archivos",
+  "short_name": "Grapa",
+  "description": "Une y convierte PDF, Word e imágenes en tu propio equipo, también sin internet.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F7FB",
+  "theme_color": "#F5F7FB",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/adaptable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Unir PDF", "url": "./#unir-pdf" },
+    { "name": "Unir Word", "url": "./#unir-word" },
+    { "name": "Imágenes a PDF", "url": "./#imagenes-a-pdf" }
+  ]
+}

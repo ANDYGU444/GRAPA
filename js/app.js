@@ -256,9 +256,10 @@ function estInst() {
   $('#est-inst').textContent = window.VISTA_PREVIA ? 'El botón Instalar aparece cuando la publiques.' : instalada() ? 'Ya está instalada.' : esIOS ? 'En Safari toca Compartir y luego «Agregar a inicio».' : invitacion ? 'Usa el botón Instalar de arriba.' : 'Búscala en el menú del navegador, en «Instalar app» o «Agregar a pantalla principal».';
   $('#instalar').hidden = window.VISTA_PREVIA || instalada() || !(invitacion || esIOS);
 }
-$('#abrir-ajustes').onclick = () => { $(`[name=tema][value=${temaGuardado()}]`).checked = true; estInst(); dlg.showModal(); };
+$('#abrir-ajustes').onclick = () => { $(`[name=tema][value=${temaGuardado()}]`).checked = true; ($(`[name=color][value=${colorGuardado()}]`) || $('[name=color]')).checked = true; estInst(); dlg.showModal(); };
 $('[data-cerrar]').onclick = () => dlg.close();
 dlg.onclick = e => { if (e.target === dlg) dlg.close(); };
+$$('[name=color]').forEach(r => r.onchange = () => { try { localStorage.setItem('grapa-color', r.value); } catch { /* sin memoria */ } ponerColor(r.value); });
 $$('[name=tema]').forEach(r => r.onchange = () => { try { localStorage.setItem('grapa-tema', r.value); } catch { /* sin memoria */ } ponerTema(r.value); });
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); invitacion = e; estInst(); });
 addEventListener('appinstalled', () => { invitacion = null; estInst(); toast('Instalada. Ya puedes abrirla como cualquier app.'); });
