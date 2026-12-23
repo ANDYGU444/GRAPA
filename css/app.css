@@ -8,8 +8,8 @@
 [data-color=verde]{--azul:#0F9D58;--claro:#34B875;--oscuro:#0B733F;--tinte:#EDF7F2}
 [data-color=coral]{--azul:#FF5722;--claro:#FF7A50;--oscuro:#C43B10;--tinte:#FFF3EF}
 [data-color=rosa]{--azul:#D81B60;--claro:#F04B87;--oscuro:#A00E41;--tinte:#FDF0F4}
-:root{--fondo:#F5F7FB;--hoja:#fff;--hoja2:#F6F7FC;--tinta:#141829;--tenue:#5C6278;--linea:#D9DCEB;--azul-txt:var(--oscuro);--azul-suave:var(--tinte);--grapa:#FF7A45;--pdf:#EA4335;--word:#2B6CB0;--img:#2E7D32;--zip:#6A6F88;--mal:#B4232A;--mal-f:#FDEBEC;--rf1:#4F5BFF;--rf2:#A855F7;color-scheme:light}
-[data-tema=oscuro]{--fondo:#0A0C15;--hoja:#151827;--hoja2:#1C2033;--tinta:#EDEFFA;--tenue:#A2A8C4;--linea:#2A2F47;--azul-txt:color-mix(in srgb,var(--claro),#fff 40%);--azul-suave:color-mix(in srgb,var(--azul) 24%,#151827);--mal:#FF9A9E;--mal-f:#35181C;--rf1:#8E97FF;--rf2:#CB9BFF;color-scheme:dark}
+:root{--fondo:var(--tinte);--hoja:#fff;--hoja2:color-mix(in srgb,var(--tinte) 60%,#fff);--tinta:#141829;--tenue:#4A5568;--linea:color-mix(in srgb,var(--azul) 18%,#E2E5EE);--azul-txt:var(--oscuro);--azul-suave:var(--tinte);--grapa:#FF7A45;--pdf:#EA4335;--word:#2B6CB0;--img:#2E7D32;--zip:#6A6F88;--mal:#B4232A;--mal-f:#FDEBEC;--rf1:#4F5BFF;--rf2:#A855F7;color-scheme:light}
+[data-tema=oscuro]{--fondo:color-mix(in srgb,var(--azul) 9%,#090A11);--hoja:color-mix(in srgb,var(--azul) 11%,#141622);--hoja2:color-mix(in srgb,var(--azul) 14%,#1B1E2D);--tinta:#EDEFFA;--tenue:#A2A8C4;--linea:color-mix(in srgb,var(--azul) 26%,#282B3D);--azul-txt:color-mix(in srgb,var(--claro),#fff 40%);--azul-suave:color-mix(in srgb,var(--azul) 24%,#151827);--mal:#FF9A9E;--mal-f:#35181C;--rf1:#8E97FF;--rf2:#CB9BFF;color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
@@ -170,3 +170,14 @@ dialog::backdrop{background:#05060ba6}
 .colores input{position:absolute;opacity:0}
 .colores i{width:18px;height:18px;border-radius:6px;flex:none}
 [data-color=coral] .mesa::before{border-color:#fff}
+/* El color elegido también tiñe el logo, los títulos, el pie y la barra */
+[data-color]:not([data-color=azul]){--g1:var(--claro);--g2:var(--azul);--g3:var(--oscuro);--g4:var(--oscuro);--g5:var(--azul);--g6:color-mix(in srgb,var(--claro),#fff 55%)}
+[data-color=coral]{--n1:#fff;--n2:#FFE3D6}
+.logo svg{width:38px;height:38px}
+.grupos h2,.cab h1{color:var(--oscuro)}
+[data-tema=oscuro] .grupos h2,[data-tema=oscuro] .cab h1{color:var(--azul-txt)}
+.filas,.archivos li,.opciones,.hojas li,.prog,.listo,.vacio{border:1px solid var(--linea)}
+.fila:hover{background:var(--azul-suave)}
+.rf{display:inline-flex;align-items:center;gap:6px}
+.rf img{width:64px;height:45px;object-fit:contain}
+.rf a{display:inline-flex;align-items:center;min-height:36px}
